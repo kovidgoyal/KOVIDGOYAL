@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Kovid Goyal&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 65276, Total Commits  : 1127392, Total PRs: 57, Total Issues: 176, Contributed to (last year): 7</desc>
+        <desc id="descId">Total Stars Earned: 65272, Total Commits  : 1127439, Total PRs: 57, Total Issues: 176, Contributed to (last year): 7</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 49.71300728631166;
+        stroke-dashoffset: 49.712999364958776;
       }
     }
   
